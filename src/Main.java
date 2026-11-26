@@ -1,7 +1,7 @@
 public class Main {
     static void main(){
         Suscripcion[] suscripcion = {
-                new SuscripcionFija("Manolin", 520.12),
+                new SuscripcionFija("Manolin", 515.12),
                 new SuscripcionPorUso("Luis", 50, 10.15),
         };
 
